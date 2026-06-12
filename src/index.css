@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 bg-gradient-to-br from-gray-50 to-blue-50 min-h-screen;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-lg border border-white/20 shadow-xl rounded-2xl;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold rounded-xl hover:from-primary-600 hover:to-secondary-600 transition-all duration-300 shadow-lg hover:shadow-xl active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white/90 text-primary-700 font-semibold rounded-xl border border-primary-200 hover:bg-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white/70 border border-gray-300 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all duration-200;
+  }
+
+  .step-container {
+    @apply max-w-4xl mx-auto p-8 glass-card animate-fade-in;
+  }
+
+  .markdown-content {
+    @apply max-w-none text-gray-700;
+  }
+  
+  .markdown-content h1,
+  .markdown-content h2,
+  .markdown-content h3,
+  .markdown-content h4 {
+    @apply text-primary-800 font-bold mb-4;
+  }
+  
+  .markdown-content h1 {
+    @apply text-3xl;
+  }
+  
+  .markdown-content h2 {
+    @apply text-2xl;
+  }
+  
+  .markdown-content h3 {
+    @apply text-xl;
+  }
+  
+  .markdown-content p {
+    @apply mb-4 leading-relaxed;
+  }
+  
+  .markdown-content ul {
+    @apply list-disc pl-6 mb-4;
+  }
+  
+  .markdown-content li {
+    @apply mb-2;
+  }
+  
+  .markdown-content li::marker {
+    @apply text-primary-500;
+  }
+}
